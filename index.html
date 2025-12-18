@@ -1,0 +1,39 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Jogo da Memória | Linguagens</title>
+
+</head>
+<body>
+
+  <div class="game-container">
+    <div class="win-overlay" id="winOverlay">
+      <div class="win-box">
+        <h2>🔥 Vitória 🔥</h2>
+        <p>Você completou o jogo</p>
+        <div id="summary" style="margin:12px 0; font-size:14px; line-height:1.4;"></div>
+        <button id="playAgain">Jogar novamente</button>
+      </div>
+    </div>
+
+    <header>
+      <div>Tentativas: <span id="moves">0</span></div>
+      <div>Tempo: <span id="time">0</span>s</div>
+      <div>Vitórias: <span id="wins">0</span></div>
+    </header>
+
+    <select id="difficulty">
+      <option value="normal">Normal</option>
+      <option value="hard">Difícil</option>
+    </select>
+
+    <div class="grid" id="grid"></div>
+    <button id="reset">Reiniciar</button>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
